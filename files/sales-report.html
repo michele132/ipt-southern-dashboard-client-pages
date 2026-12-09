@@ -1,0 +1,244 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Southern Insurance Group Sales Reports</title>
+<style>
+:root { --font-anthropic-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; --font-anthropic-serif: Georgia, "Times New Roman", serif;
+  --color-bg:#f7f6f2; --color-panel:#ffffff; --color-fg:#1f1e1b; --color-fg-muted:#6b675e; --color-border-line:#e3e0d7;
+  --color-ok:#2f7d4f; --color-warn:#a2541b; --color-bad:#b3261e;
+  --cds-gap-xs:6px; --cds-gap-sm:10px; --cds-gap-md:14px; --cds-gap-lg:20px; --cds-gap-xl:32px;
+  --cds-pad-sm:8px; --cds-pad-md:12px; --cds-pad-lg:18px; --cds-radius:10px;
+  --cds-font-size-title:34px; --cds-font-size-heading:22px; --cds-font-size-body:17px; --cds-font-size-caption:15px; --cds-font-weight-medium:600;
+  color-scheme: light; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --color-bg:#1b1a17; --color-panel:#24231f; --color-fg:#ecebe6; --color-fg-muted:#a6a298; --color-border-line:#3a3832; --color-ok:#5fbf86; --color-warn:#e0955a; --color-bad:#f07a70; color-scheme: dark; } }
+:root[data-theme="dark"] { --color-bg:#1b1a17; --color-panel:#24231f; --color-fg:#ecebe6; --color-fg-muted:#a6a298; --color-border-line:#3a3832; --color-ok:#5fbf86; --color-warn:#e0955a; --color-bad:#f07a70; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-family: var(--font-anthropic-sans); font-size: 17px; }
+.rose-page { max-width: 1480px; margin: 0 auto; padding: 28px 16px 48px; }
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+</head><body><div class="rose-page">
+<script type="application/json" id="rose-data">{"data": {"scorecard": [{"order": "1", "metric": "Total revenue (incl. contingency)", "goal": "", "actual": "", "variance": "", "status": "Close", "owner": "David", "notes": "Through Nov ≈ $3.1M; projected finish $3.3–3.4M; about $50K short of goal. Confirm with Carey."}, {"order": "2", "metric": "New business written premium", "goal": "", "actual": "", "variance": "", "status": "", "owner": "Patrick", "notes": "Roughly $7M expected (Nov estimate)."}, {"order": "3", "metric": "Commercial new business premium", "goal": "", "actual": "", "variance": "", "status": "", "owner": "Patrick", "notes": ""}, {"order": "4", "metric": "Policy retention", "goal": "0.9", "actual": "0.81", "variance": "-0.09", "status": "Missed", "owner": "Jenn", "notes": "Average across books, per PFS."}, {"order": "5", "metric": "Household retention", "goal": "", "actual": "", "variance": "", "status": "Not tracked", "owner": "Jenn", "notes": "Ask PFS to start tracking."}, {"order": "6", "metric": "Revenue retention", "goal": "", "actual": "", "variance": "", "status": "Not tracked", "owner": "Jenn", "notes": "Ask PFS to start tracking."}, {"order": "7", "metric": "EBITDA margin (with contingency)", "goal": "", "actual": "0.16", "variance": "", "status": "", "owner": "David & Carey", "notes": "Estimate; confirm with Carey. Bank wants 20%+ to finance acquisitions."}, {"order": "8", "metric": "EBITDA margin (before contingency)", "goal": "", "actual": "0.06", "variance": "", "status": "", "owner": "David & Carey", "notes": "Estimate; confirm with Carey."}, {"order": "9", "metric": "Total leads per month", "goal": "", "actual": "", "variance": "", "status": "", "owner": "Patrick", "notes": "Ramsey + Google/SEO + self-generated."}, {"order": "10", "metric": "Self-generated leads per month", "goal": "", "actual": "", "variance": "", "status": "", "owner": "Patrick", "notes": "Mortgage broker, realtor, cold call, referral."}, {"order": "11", "metric": "Personal lines close rate", "goal": "", "actual": "", "variance": "", "status": "", "owner": "Patrick", "notes": "Went up in 2026; get the actual number."}, {"order": "12", "metric": "Lead spend per month", "goal": "", "actual": "", "variance": "", "status": "", "owner": "David", "notes": "Ramsey territories were cut back; confirm current spend."}, {"order": "13", "metric": "Year-end headcount", "goal": "", "actual": "", "variance": "", "status": "", "owner": "David", "notes": "About 30, including VAs."}], "producers": [{"order": "1", "producer": "Jackson Hilton", "line": "Commercial", "nb_goal": "", "nb_actual": "", "pct_to_goal": "", "close_rate": "", "leads": "", "self_gen": "", "retention": "", "notes": ""}, {"order": "2", "producer": "Rachel Rogers", "line": "Commercial", "nb_goal": "", "nb_actual": "", "pct_to_goal": "", "close_rate": "", "leads": "", "self_gen": "", "retention": "", "notes": "Also writes some personal lines and handles much of the inbound flow."}, {"order": "3", "producer": "Caleb Jowers", "line": "Commercial", "nb_goal": "", "nb_actual": "", "pct_to_goal": "", "close_rate": "", "leads": "", "self_gen": "", "retention": "", "notes": "Started late Sept 2026 (partial year)."}, {"order": "4", "producer": "Peyton Keeley", "line": "Commercial", "nb_goal": "", "nb_actual": "", "pct_to_goal": "", "close_rate": "", "leads": "", "self_gen": "", "retention": "", "notes": "Left Oct 2026."}, {"order": "5", "producer": "Joel Stover", "line": "Personal", "nb_goal": "", "nb_actual": "", "pct_to_goal": "", "close_rate": "", "leads": "", "self_gen": "", "retention": "", "notes": "Expected to coach PL producers 2 hrs/week."}, {"order": "6", "producer": "Eddie Stahlnecker", "line": "Personal", "nb_goal": "", "nb_actual": "", "pct_to_goal": "", "close_rate": "", "leads": "", "self_gen": "", "retention": "", "notes": ""}, {"order": "7", "producer": "Cam Smith", "line": "Personal", "nb_goal": "", "nb_actual": "", "pct_to_goal": "", "close_rate": "", "leads": "", "self_gen": "", "retention": "", "notes": ""}, {"order": "8", "producer": "Tim Fanning", "line": "Personal", "nb_goal": "", "nb_actual": "", "pct_to_goal": "", "close_rate": "", "leads": "", "self_gen": "", "retention": "", "notes": "New; Ramsey leads not turned on yet."}, {"order": "9", "producer": "Karrame Campbell", "line": "Personal", "nb_goal": "", "nb_actual": "", "pct_to_goal": "", "close_rate": "", "leads": "", "self_gen": "", "retention": "", "notes": ""}, {"order": "10", "producer": "Stephanie Tavenner", "line": "Personal", "nb_goal": "", "nb_actual": "", "pct_to_goal": "", "close_rate": "", "leads": "", "self_gen": "", "retention": "", "notes": ""}, {"order": "11", "producer": "David Mosely", "line": "Personal", "nb_goal": "", "nb_actual": "", "pct_to_goal": "", "close_rate": "", "leads": "", "self_gen": "", "retention": "", "notes": ""}, {"order": "12", "producer": "Bill Bethea", "line": "Personal", "nb_goal": "", "nb_actual": "", "pct_to_goal": "", "close_rate": "", "leads": "", "self_gen": "", "retention": "", "notes": ""}, {"order": "13", "producer": "Lance Pittman", "line": "Personal", "nb_goal": "", "nb_actual": "", "pct_to_goal": "", "close_rate": "", "leads": "", "self_gen": "", "retention": "", "notes": ""}], "goals": [{"order": "1", "rank": "", "goal": "Grow revenue", "decision": "", "metric": "Total revenue (Carey's organic projection: $3.7–3.8M)", "baseline": "~$3.35M (confirm)", "target": "", "owner": "David", "q1_milestone": "", "due": ""}, {"order": "2", "rank": "", "goal": "Raise retention to 90%", "decision": "", "metric": "Policy, household, and revenue retention", "baseline": "81% (policy)", "target": "90%", "owner": "Jenn", "q1_milestone": "AM book rebalance live 1/1; PFS tracking all three numbers", "due": ""}, {"order": "3", "rank": "", "goal": "Launch the inside sales structure", "decision": "", "metric": "Live date", "baseline": "Not launched", "target": "", "owner": "David & Patrick", "q1_milestone": "Set the launch date", "due": ""}, {"order": "4", "rank": "", "goal": "Increase leads to inside sales", "decision": "", "metric": "Leads per month by source", "baseline": "", "target": "", "owner": "David", "q1_milestone": "", "due": ""}, {"order": "5", "rank": "", "goal": "Raise EBITDA margin", "decision": "", "metric": "EBITDA margin (with contingency)", "baseline": "~16%", "target": "20%+ (bank threshold)", "owner": "David & Carey", "q1_milestone": "", "due": ""}, {"order": "6", "rank": "", "goal": "Hire a 4th commercial producer", "decision": "", "metric": "Producer hired and ramping", "baseline": "3 commercial producers", "target": "", "owner": "David & Patrick", "q1_milestone": "", "due": ""}, {"order": "7", "rank": "", "goal": "Close an acquisition", "decision": "", "metric": "Deal closed", "baseline": "", "target": "", "owner": "David", "q1_milestone": "", "due": ""}, {"order": "8", "rank": "", "goal": "PL producer development program", "decision": "", "metric": "Benchmarks per producer", "baseline": "Joel's 2 hrs/week coaching not happening yet", "target": "", "owner": "Patrick & Joel", "q1_milestone": "", "due": ""}, {"order": "9", "rank": "", "goal": "New-hire training program", "decision": "", "metric": "Training manual + in-person onboarding week", "baseline": "None", "target": "", "owner": "Jenn & Savannah", "q1_milestone": "", "due": ""}, {"order": "10", "rank": "", "goal": "Streamline tech and KPI reporting", "decision": "", "metric": "KPIs without manual pulls from QQ", "baseline": "", "target": "", "owner": "David", "q1_milestone": "Supersonic evaluation", "due": ""}, {"order": "11", "rank": "", "goal": "Career paths for every role", "decision": "", "metric": "AM levels 1–3 defined", "baseline": "", "target": "", "owner": "Jenn & Savannah", "q1_milestone": "", "due": ""}, {"order": "12", "rank": "", "goal": "Add carrier appointments", "decision": "", "metric": "Appointments added", "baseline": "", "target": "", "owner": "David", "q1_milestone": "", "due": ""}, {"order": "13", "rank": "", "goal": "Protect David's focus time", "decision": "", "metric": "Focus blocks kept per week", "baseline": "", "target": "", "owner": "David & Jenna", "q1_milestone": "", "due": ""}]}}</script>
+<script>
+/* Stand-in for the Claude dashboard runtime: serves the saved data and runs the page's own drawing code. */
+(function () {
+  const RAW = JSON.parse(document.getElementById('rose-data').textContent);
+  window.SIG = { checks: RAW.checks || {}, db: null, canEdit: false, me: null };
+  const loaders = {}, calcs = {}, draws = {}, cache = {};
+  function get(id) {
+    if (cache[id]) return cache[id];
+    if (calcs[id]) {
+      const c = calcs[id];
+      const args = (c.inputs || []).map((i) => { const v = get(i); return v.status === 'ok' ? v.data : (calcs[i] ? null : []); });
+      try { cache[id] = { status: 'ok', data: c.fn(...args) }; }
+      catch (e) { console.error(id, e); cache[id] = { status: 'error', data: null, message: String(e) }; }
+      return cache[id];
+    }
+    if (Object.prototype.hasOwnProperty.call(RAW.data, id)) {
+      let d = RAW.data[id];
+      if (loaders[id]) {
+        try { d = loaders[id].fn({ answer: d, text: JSON.stringify(d) }); }
+        catch (e) { console.error(id, e); return (cache[id] = { status: 'error', data: [], message: String(e) }); }
+      }
+      return (cache[id] = { status: 'ok', data: d });
+    }
+    return { status: 'missing', data: [] };
+  }
+  function run(name) {
+    const fn = draws[name]; if (!fn) return;
+    document.querySelectorAll('[data-draw="' + name + '"]').forEach((el) => { try { fn(el); } catch (e) { console.error(name, e); } });
+  }
+  window.dash = {
+    data: (id) => Object.assign({ refreshing: false, meta: {} }, get(id)),
+    calc: (id, spec) => { calcs[id] = spec; },
+    loader: (id, spec) => { loaders[id] = spec; },
+    draw: (name, fn) => { if (typeof fn === 'function') draws[name] = fn; else run(name); },
+    onData: (fn) => { try { fn(); } catch (e) { console.error(e); } },
+    refresh: () => {}, params: () => ({}), setParams: () => {}, resetParams: () => {}, setLink: () => {},
+    colors: ['#21418a', '#2f7d4f', '#a2541b', '#8a6d12', '#6b675e'],
+    _runAll: () => Object.keys(draws).forEach(run)
+  };
+})();
+</script>
+<style>
+.sr { font-family: var(--font-anthropic-sans); color: var(--color-fg); display: flex; flex-direction: column; gap: var(--cds-gap-xl); }
+.sr-title { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; line-height: 1.15; }
+.sr-sub { margin: 4px 0 0; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.sr-take { margin: var(--cds-gap-sm) 0 0; font-size: var(--cds-font-size-body); line-height: 1.5; max-width: 80ch; }
+.sr-take b { font-weight: var(--cds-font-weight-medium); }
+.sr-nav { display: flex; flex-wrap: wrap; gap: var(--cds-gap-xs); }
+.sr-nav a { font-size: var(--cds-font-size-caption); color: var(--color-fg); text-decoration: none; border: 1px solid var(--color-border-line); border-radius: 999px; padding: 4px 12px; background: var(--color-panel); }
+.sr-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: var(--cds-gap-md); }
+.sr-tile { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); }
+.sr-tile .lbl { font-size: 12.5px; text-transform: uppercase; letter-spacing: .04em; color: var(--color-fg-muted); }
+.sr-tile .val { font-family: var(--font-anthropic-serif); font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; margin-top: 4px; }
+.sr-tile .note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-top: 2px; }
+.sr-sec { display: flex; flex-direction: column; gap: var(--cds-gap-md); scroll-margin-top: 12px; }
+.sr-sec-head { border-bottom: 2px solid #0f4c6e; padding-bottom: var(--cds-pad-sm); }
+.sr-sec h2 { margin: 0; font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); }
+.sr-sec .help { margin: 2px 0 0; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.sr-wrap { overflow-x: auto; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); background: var(--color-panel); }
+.sr-table { width: 100%; border-collapse: collapse; font-size: var(--cds-font-size-caption); }
+.sr-table th { text-align: left; font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); padding: 8px 12px; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+.sr-table td { padding: 10px 12px; border-bottom: 1px solid var(--color-border-line); vertical-align: top; }
+.sr-table tr:last-child td { border-bottom: 0; }
+.sr-table .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.sr-table th.num { text-align: right; }
+.sr-table .name { font-weight: var(--cds-font-weight-medium); white-space: nowrap; }
+.sr-table .muted { color: var(--color-fg-muted); }
+.sr-table tr.grp td { background: var(--color-bg); font-weight: var(--cds-font-weight-medium); color: var(--color-fg); }
+.sr-pill { display: inline-block; font-size: 12.5px; border-radius: 999px; padding: 2px 8px; border: 1px solid var(--color-border-line); color: var(--color-fg-muted); white-space: nowrap; }
+.sr-pill.bad { color: var(--color-bad); border-color: currentColor; }
+.sr-pill.warn { color: var(--color-warn); border-color: currentColor; }
+.sr-pill.ok { color: var(--color-ok); border-color: currentColor; }
+.sr-note { font-size: 12.5px; color: var(--color-fg-muted); margin: 0; }
+.sr [data-dash-source-state=refreshing] { opacity: .5; }
+</style>
+
+<div class="sr">
+  <header id="top">
+    <h1 class="sr-title">Southern Insurance Group Sales Reports</h1>
+    <p class="sr-sub"><a href="../" style="color:inherit">&larr; Back to Client Dashboard</a> · 2026 Scorecard and 2027 Planning · from the scorecard workbook in Southern's shared Sales folder</p>
+    <p class="sr-take" data-draw="take">—</p>
+  </header>
+
+  <nav class="sr-nav" aria-label="Sections"><a href="#scorecard">2026 Scorecard</a><a href="#producers">Producer Results</a><a href="#goals">2027 Goals</a></nav>
+
+  <div class="sr-tiles" id="tiles">
+    <div class="sr-tile"><div class="lbl">Producers</div><div class="val" data-draw="t-count" data-source="prod_totals" data-field="producers" data-row="0">—</div><div class="note" data-draw="t-split"></div></div>
+    <div class="sr-tile"><div class="lbl">NB Premium Goal</div><div class="val" data-draw="t-goal" data-source="prod_totals" data-field="nb_goal" data-row="0">—</div><div class="note">All producers, 2026</div></div>
+    <div class="sr-tile"><div class="lbl">NB Premium Actual</div><div class="val" data-draw="t-actual" data-source="prod_totals" data-field="nb_actual" data-row="0">—</div><div class="note" data-draw="t-pct"></div></div>
+  </div>
+
+  <section class="sr-sec" id="scorecard">
+    <div class="sr-sec-head"><h2>2026 Scorecard</h2><p class="help">Agency results against 2026 goals. Blank cells are still being filled in before the planning meeting.</p></div>
+    <div class="sr-wrap">
+      <table class="sr-table" data-source="scorecard" data-row-key="order">
+        <thead><tr><th data-field="metric">Metric</th><th class="num" data-field="goal">2026 Goal</th><th class="num" data-field="actual">2026 Actual</th><th class="num" data-field="variance">Variance</th><th data-field="status">Status</th><th data-field="owner">Owner</th><th data-field="notes">Notes</th></tr></thead>
+        <tbody data-draw="scorecard"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="sr-sec" id="producers">
+    <div class="sr-sec-head"><h2>Producer Results</h2><p class="help">2026 new business by producer, with close rate, leads and book retention.</p></div>
+    <div class="sr-wrap">
+      <table class="sr-table" data-source="producers" data-row-key="order">
+        <thead><tr><th data-field="producer">Producer</th><th class="num" data-field="nb_goal">NB Goal</th><th class="num" data-field="nb_actual">NB Actual</th><th class="num" data-field="pct_to_goal">% to Goal</th><th class="num" data-field="close_rate">Close Rate</th><th class="num" data-field="leads">Leads</th><th class="num" data-field="self_gen">Self-Gen</th><th class="num" data-field="retention">Retention</th><th data-field="notes">Notes</th></tr></thead>
+        <tbody data-draw="producers"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="sr-sec" id="goals">
+    <div class="sr-sec-head"><h2>2027 Goals</h2><p class="help">Candidate goals for 2027. The team commits to 3–5; the rest are parked or dropped.</p></div>
+    <div class="sr-wrap">
+      <table class="sr-table" data-source="goals" data-row-key="order">
+        <thead><tr><th data-field="rank">Rank</th><th data-field="goal">Goal</th><th data-field="metric">Metric</th><th data-field="baseline">2026 Baseline</th><th data-field="target">2027 Target</th><th data-field="owner">Owner</th><th data-field="q1_milestone">Q1 Milestone</th><th data-field="decision">Decision</th></tr></thead>
+        <tbody data-draw="goals"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <p class="sr-note">Copied from "SIG 2026 Scorecard and 2027 Planning" each weekday morning. Figures appear here as the team fills in the workbook.</p>
+</div>
+
+<script>
+const srEl = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+const srNum = (v) => { if (v == null || v === '') return null; const n = Number(String(v).replace(/[$,%\s]/g, '')); return isNaN(n) ? null : n; };
+const srPctMetric = (m) => /retention|margin|rate/i.test(String(m || ''));
+window.srFmt = (v, pct) => {
+  const n = srNum(v);
+  if (n == null) return v == null || v === '' ? '—' : String(v);
+  if (pct) return d3.format('.1%')(Math.abs(n) <= 1.5 ? n : n / 100);
+  if (Math.abs(n) >= 1000) return '$' + d3.format(',.0f')(n);
+  return d3.format(',')(n);
+};
+const srMark = (el, source, field, key) => { el.setAttribute('data-source', source); el.setAttribute('data-field', field); el.setAttribute('data-where', 'order=' + encodeURIComponent(key)); return el; };
+
+dash.calc('prod_totals', {
+  inputs: ['producers'],
+  title: 'Producer totals',
+  description: 'Number of producers and summed new business premium goal and actual.',
+  fn: (producers) => {
+    const g = producers.map((r) => srNum(r.nb_goal)).filter((x) => x != null);
+    const a = producers.map((r) => srNum(r.nb_actual)).filter((x) => x != null);
+    const goal = g.length ? d3.sum(g) : null, actual = a.length ? d3.sum(a) : null;
+    return [{
+      producers: producers.length,
+      commercial: producers.filter((r) => /commercial/i.test(r.line)).length,
+      personal: producers.filter((r) => /personal/i.test(r.line)).length,
+      nb_goal: goal, nb_actual: actual,
+      pct_to_goal: goal && actual != null ? Math.round(1000 * actual / goal) / 1000 : null
+    }];
+  }
+});
+
+const srTot = () => { const t = dash.data('prod_totals'); return t.status === 'ok' && Array.isArray(t.data) ? t.data[0] : null; };
+dash.draw('t-count', (el) => { const t = srTot(); el.textContent = t ? String(t.producers) : '—'; });
+dash.draw('t-split', (el) => { const t = srTot(); el.textContent = t ? t.commercial + ' commercial · ' + t.personal + ' personal' : ''; });
+dash.draw('t-goal', (el) => { const t = srTot(); el.textContent = t && t.nb_goal != null ? srFmt(t.nb_goal) : 'Not filled in'; });
+dash.draw('t-actual', (el) => { const t = srTot(); el.textContent = t && t.nb_actual != null ? srFmt(t.nb_actual) : 'Not filled in'; });
+dash.draw('t-pct', (el) => { const t = srTot(); el.textContent = t && t.pct_to_goal != null ? srFmt(t.pct_to_goal, true) + ' of goal' : 'All producers, 2026'; });
+
+dash.draw('take', (el) => {
+  const s = dash.data('scorecard');
+  if (s.status !== 'ok' || !Array.isArray(s.data)) { el.textContent = '—'; return; }
+  const ret = s.data.find((r) => /^policy retention/i.test(r.metric));
+  const rev = s.data.find((r) => /^total revenue/i.test(r.metric));
+  el.replaceChildren();
+  if (ret && srNum(ret.actual) != null) {
+    el.append('Policy retention finished 2026 at ');
+    const b = srEl('b', null, srFmt(ret.actual, true)); srMark(b, 'scorecard', 'actual', ret.order); el.append(b);
+    if (srNum(ret.goal) != null) { el.append(' against a goal of '); const g = srEl('b', null, srFmt(ret.goal, true)); srMark(g, 'scorecard', 'goal', ret.order); el.append(g); }
+    el.append('. ');
+  }
+  if (rev && rev.notes) el.append('Revenue: ' + rev.notes);
+  if (!el.childNodes.length) el.textContent = 'The scorecard is being filled in ahead of the 2027 planning meeting.';
+});
+
+dash.draw('scorecard', (tb) => {
+  const d = dash.data('scorecard');
+  tb.replaceChildren();
+  if (d.status !== 'ok' || !Array.isArray(d.data)) { if (d.status !== 'loading') { const tr = srEl('tr'); const td = srEl('td', 'muted', 'Failed to load'); td.colSpan = 7; tr.append(td); tb.append(tr); } return; }
+  for (const r of d.data) {
+    const pct = srPctMetric(r.metric);
+    const tr = srEl('tr'); tr.setAttribute('data-key', encodeURIComponent(r.order));
+    tr.append(srEl('td', 'name', r.metric));
+    tr.append(srEl('td', 'num', srFmt(r.goal, pct)), srEl('td', 'num', srFmt(r.actual, pct)), srEl('td', 'num', srFmt(r.variance, pct)));
+    const st = srEl('td'); if (r.status) { const s = String(r.status).toLowerCase(); st.append(srEl('span', 'sr-pill' + (/miss/.test(s) ? ' bad' : /close|not tracked/.test(s) ? ' warn' : /hit|met|ahead/.test(s) ? ' ok' : ''), r.status)); } tr.append(st);
+    tr.append(srEl('td', null, r.owner || ''), srEl('td', 'muted', r.notes || ''));
+    tb.append(tr);
+  }
+});
+
+dash.draw('producers', (tb) => {
+  const d = dash.data('producers');
+  tb.replaceChildren();
+  if (d.status !== 'ok' || !Array.isArray(d.data)) { if (d.status !== 'loading') { const tr = srEl('tr'); const td = srEl('td', 'muted', 'Failed to load'); td.colSpan = 9; tr.append(td); tb.append(tr); } return; }
+  for (const [line, rows] of d3.groups(d.data, (r) => r.line || 'Other')) {
+    const g = srEl('tr', 'grp'); const gd = srEl('td', null, line + ' Lines'); gd.colSpan = 9; g.append(gd); tb.append(g);
+    for (const r of rows) {
+      const tr = srEl('tr'); tr.setAttribute('data-key', encodeURIComponent(r.order));
+      tr.append(srEl('td', 'name', r.producer));
+      tr.append(srEl('td', 'num', srFmt(r.nb_goal)), srEl('td', 'num', srFmt(r.nb_actual)), srEl('td', 'num', srFmt(r.pct_to_goal, true)), srEl('td', 'num', srFmt(r.close_rate, true)), srEl('td', 'num', srFmt(r.leads)), srEl('td', 'num', srFmt(r.self_gen)), srEl('td', 'num', srFmt(r.retention, true)));
+      tr.append(srEl('td', 'muted', r.notes || ''));
+      tb.append(tr);
+    }
+  }
+});
+
+dash.draw('goals', (tb) => {
+  const d = dash.data('goals');
+  tb.replaceChildren();
+  if (d.status !== 'ok' || !Array.isArray(d.data)) { if (d.status !== 'loading') { const tr = srEl('tr'); const td = srEl('td', 'muted', 'Failed to load'); td.colSpan = 8; tr.append(td); tb.append(tr); } return; }
+  const rows = d.data.slice().sort((a, b) => (srNum(a.rank) ?? 99) - (srNum(b.rank) ?? 99) || Number(a.order) - Number(b.order));
+  for (const r of rows) {
+    const tr = srEl('tr'); tr.setAttribute('data-key', encodeURIComponent(r.order));
+    tr.append(srEl('td', 'num', r.rank || '—'), srEl('td', 'name', r.goal), srEl('td', null, r.metric || ''), srEl('td', null, r.baseline || '—'), srEl('td', null, r.target || '—'), srEl('td', null, r.owner || ''), srEl('td', 'muted', r.q1_milestone || ''));
+    const dc = srEl('td'); if (r.decision) dc.append(srEl('span', 'sr-pill' + (/commit/i.test(r.decision) ? ' ok' : /drop/i.test(r.decision) ? ' bad' : /park/i.test(r.decision) ? ' warn' : ''), r.decision)); tr.append(dc);
+    tb.append(tr);
+  }
+});
+</script>
+<script>dash._runAll();</script></div></body></html>
